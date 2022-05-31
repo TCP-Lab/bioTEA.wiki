@@ -9,4 +9,4 @@ For information on how to make an options file, read the [BioTEA analyze options
 - To learn how to read the bioTEA logs, read the [BioTEA log files](https://github.com/CMA-Lab/bioTEA/wiki/BioTEA-Log-Files) page.
 - To learn how to interpret the bioTEA output plots, read the [Quality Control plots](https://github.com/CMA-Lab/bioTEA/wiki/Quality-Control-Plots) page.
 
-If you have suggestions on how to improve the wiki, or you encounter issues or wrong information, please [open an issue](https://github.com/CMA-Lab/bioTEA/issues/new/choose) and tag it as "documentation".
+If you have suggestions on how to improve the wiki, or you encounter issues or wrong information, please [open a documentation issue](https://github.com/CMA-Lab/bioTEA/issues/new?assignees=&labels=documentation&template=documentation-change.md&title=%5BDOCS%5D+).

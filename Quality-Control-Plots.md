@@ -1,6 +1,4 @@
-# Quality control plots
-
-> **Disclaimer**: We have yet to include plots to this article. Please refer to the publication for examples.
+> **Disclaimer**: We have yet to include plots to this article. Please refer to the publication for examples. Sorry!
 
 This section provides explanations on how to interpret the quality control plots produced by the various commands, and additional details on how these are created.
 

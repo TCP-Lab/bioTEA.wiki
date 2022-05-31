@@ -8,7 +8,7 @@ BioTEA looks in the following places for such a file:
 
 The files lower in this list override the ones above.
 
-## Available options:
+## Available options
 Currently, bioTEA has these global options:
 - `log_folder`: Where the bioTEA generic log file is stored. Defaults to `$HOME/.bioTEA/logs/"`.
 

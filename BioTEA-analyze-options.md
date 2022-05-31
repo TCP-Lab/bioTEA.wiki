@@ -1,4 +1,4 @@
-The configuration file created in the previous step follows the `yaml` format.
+The configuration file created by `biotea initialize` follows the [`yaml` format](https://yaml.org/).
 
 The options are divided into sections. Each section controls different aspects of the analysis. The possible types of the various options are annotated in parentheses. The available options are:
 
@@ -25,5 +25,5 @@ The options are divided into sections. Each section controls different aspects o
   - **`group_colors` (`list of str`)**: A list of strings that can be understood by `R` to be a colour. Each colour will be paired with a different condition type in the experimental design, so at least that many colours must be specified. A list of possible colours can be found [here](http://www.stat.columbia.edu/~tzheng/files/Rcolor.pdf).
   - **`filters`**: The parameters used by the analysis to filter the data:
     - **`log2_expression` (`float`)**: Filter out any genes that have lower Log2 expression than this value. This value depends a lot on the experiment, and is generally higher for Agilent arrays. The default of "4" is good for Affymetrix arrays.
-    - **`fold_change` (`float`)**: Filter out (mark as non-differentially-expressed) any genes that have lower absolute Fold Change than this value. This is used to remove from the analysis all genes that, even if detected to be a DEG, as additional validation with other methods (such as `PCR`) would be impossible.
+    - **`fold_change` (`float`)**: Filter out (mark as non-differentially-expressed) any genes that have lower absolute Fold Change than this value. This is used to remove from the analysis all genes that even if detected to be a DEG have too little expression, as additional validation with other methods (such as `PCR`) would be impossible.
     - **`min_groupwise_presence` (`float`)**: A value between 0 and 1, representing the proportion of samples in a single group of interest in which the `fold_change` filter threshold must be violated to be filtered out. If a gene passes the filter in at least one group, it is retained in the analysis. This allows for a more conservative filtering of the genes.

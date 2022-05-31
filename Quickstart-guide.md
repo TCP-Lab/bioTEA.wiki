@@ -15,6 +15,9 @@ biotea retrieve ./GEOdata GSE28735
 cd ./GEOdata
 ```
 The command handles the download and parsing of metadata, which is useful later on.
+
+> **Notice**: Please do note that the bioTEA retirieve command is currently not very robust. Any errors or mistakes on the author's part in generating the MINIML file from the GEO repository, or particular differences in some MINIML files can cause the command to fail. If it does, please file a bug report and download the data manually. A `metadata.csv` file can also be generated manually, if you want to use `biotea initialize` later on. We apologize for any inconvenience.
+
 Next, make a `biotea analyze` options file with the helper `biotea initialize`:
 ```bash
 biotea initialize . metadata.csv

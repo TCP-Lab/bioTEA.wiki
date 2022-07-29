@@ -52,4 +52,4 @@ Volcano plots created by bioTEA can be labelled with HUGO symbols, if an annotat
 
 ## Footnotes
 
-**1**: When reading "Group 1 vs Group 2" it is assumed that the M value is calculated as log<sub>2</sub>(*G**r**o**u**p*2) − log<sub>2</sub>(*G**r**o**u**p*1)
+**1**: When reading "test vs control" it is assumed that the M value is calculated as log<sub>2</sub>(test) − log<sub>2</sub>(control)
